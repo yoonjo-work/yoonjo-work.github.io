@@ -12,7 +12,7 @@ Working Papers
 <ul class="papers">
     <li>
     <a class="paper-title" href="{{ '/files/BJY_InflationGrease.pdf' | relative_url }}">Does Inflation Grease the Wheels of Labor Markets? Experimental Evidence from Real Pay Cuts</a>
-    <div class="paper-meta">with ChaeWon Baek and Vitaliia Yaremko.</div>
+    <div class="paper-meta">with <a class="coauthor" href="https://sites.google.com/view/100cw">ChaeWon Baek</a> and <a class="coauthor" href="https://sites.google.com/view/vyaremko">Vitaliia Yaremko</a>.</div>
     <div class="paper-links"><a href="{{ '/files/BJY_InflationGrease.pdf' | relative_url }}">Paper</a> · <details><summary>Abstract</summary><p>Inflation is thought to grease the wheels of the labor market because it lets employers lower real pay without cutting nominal pay. We test this in an online real-effort experiment with 3,155 workers. Treated workers lose 30 percent of the dollar value of a bonus through a nominal cut, a pay freeze while prices rise, or a raise below inflation. The three forms raise exit by a similar amount, but only the nominal cut lowers effort, by about 2 percent of output per minute. Workers perceive a cut of about the same size in the three forms, which is consistent with similar exit. Effort follows the posted nominal bonus and not what workers report about their pay: workers behave as if they know the real cut but feel the nominal one. Vignettes about workers' own jobs and CPS–ATUS data also point to less work after a nominal cut. In a search and matching model with the measured responses, firms rarely cut nominal wages, and higher inflation reduces layoffs by much more than it raises quits.</p></details></div>
   </li>
   <li>
